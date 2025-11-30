@@ -1,0 +1,39 @@
+{
+  "todos": [
+    {
+      "id": "0a04",
+      "title": "Новая задача 1",
+      "completed": false
+    },
+    {
+      "id": "f205",
+      "title": "Новая задача 2",
+      "completed": false
+    },
+    {
+      "id": "e08c",
+      "title": "Новая задача 3",
+      "completed": false
+    },
+    {
+      "id": "4da9",
+      "title": "Новая задача 4",
+      "completed": false
+    },
+    {
+      "id": "c5af",
+      "title": "Новая задача 5",
+      "completed": false
+    },
+    {
+      "id": "74e9",
+      "title": "Новая задача 6",
+      "completed": false
+    },
+    {
+      "id": "c776",
+      "title": "Новая задача 7",
+      "completed": false
+    }
+  ]
+}

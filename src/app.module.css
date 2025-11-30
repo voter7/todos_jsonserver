@@ -1,0 +1,186 @@
+body {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  background-color: #eef2f3; /* светлый фон для уюта */
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 40px;
+  padding: 10px 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  position: relative;
+}
+
+/* контейнер задачи */
+.todoContainer {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* список задач */
+.todoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* элемент списка */
+.todoListItem {
+  background-color: #f8f9fa; /* светлый серый фон */
+  padding: 16px 20px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+/* при наведении — эффект */
+.todoListItem:hover {
+  background-color: #e2e6ea;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+  transform: translateY(-2px);
+}
+
+
+/* кнопка */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  margin-top: 25px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background-color: #27ae60; /* сочный зеленый */
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+.btn:hover {
+  background-color: #2ecc71;
+  transform: translateY(-2px);
+}
+
+.emptyMessage {
+  font-size: 1.2rem; /* увеличенный шрифт */
+  color: #666; /* мягкий серый цвет */
+  text-align: center; /* по центру */
+  margin: 20px 0; /* отступы сверху и снизу */
+  font-family: Arial, sans-serif; /* читаемый шрифт */
+  padding: 10px;
+  background-color: #f0f0f0; /* светлый фон для выделения */
+  border-radius: 8px; /* скругленные углы */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* легкая тень */
+}
+
+.btnEdit {
+  background-color: #4CAF50; /* зеленый цвет */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  margin-left: auto
+}
+
+.btnEdit:hover {
+  background-color: #45a049;
+}
+
+.btnDelete {
+  background-color: #f44336; /* красный цвет */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.btnDelete:hover {
+  background-color: #da190b;
+}
+
+
+
+.btnSave {
+  background-color: #4CAF50; /* Зеленый цвет */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 8px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.btnSave:hover {
+  background-color: #45a049;
+}
+
+.btnCancel {
+  background-color: #f44336; /* Красный цвет */
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.btnCancel:hover {
+  background-color: #da190b;
+}
+
+.inputTask {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  outline: none;
+  transition: border-color 0.3s, box-shadow 0.3s;
+  width: 100%; /* растягивается по контейнеру, если нужно */
+  box-sizing: border-box;
+}
+
+.inputTask:focus {
+  border-color: #4CAF50; /* зеленый при фокусе */
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+.searchInput {
+  padding: 8px 12px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  max-width: 700px;
+  margin: 0 auto;
+  display: block;
+  margin-bottom: 20px;
+}
